@@ -1,0 +1,22 @@
+---
+title: "beginning"
+format: html
+editor: visual
+---
+
+#2. Create a directory called `img` and save a screen shot of your RStudio session for the project. Include your screenshot in the Quarto document.
+
+![](img/Screenshot.jpeg)
+
+#3. Next, in your Quarto document, define variables $a=1, b=-1, c=-2$ and print out the solutions to $f(x) = ax^2+bx+c=0$. Do not report complex solutions, only real numbers.
+
+```{r}
+a = 1
+b = -1
+c = -2
+
+dis = b**2 - 4*a*c
+root1 = (-b + sqrt(dis))/2*a
+root2 = (-b - sqrt(dis))/2*a
+print(c(root1, root2))
+```
